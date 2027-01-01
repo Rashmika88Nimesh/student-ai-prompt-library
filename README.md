@@ -3,7 +3,7 @@
 A collection of tested, structured AI prompts built for university students—focused on studying, coding, project documentation, career prep, and data tasks.
 
 ## Why I Built This
-This is my first Applied AI portfolio project as a 2nd-year BICT undergraduate at the University of Vavuniya. Instead of using one-line prompts, each template applies practical prompting techniques (role prompting, clear constraints, few-shot examples, and structured output) to get reliable results.
+This is my first Applied AI portfolio project as a 3rd-year BICT undergraduate at the University of Vavuniya. Instead of using one-line prompts, each template applies practical prompting techniques (role prompting, clear constraints, few-shot examples, and structured output) to get reliable results.
 
 ## Repository Structure
 
