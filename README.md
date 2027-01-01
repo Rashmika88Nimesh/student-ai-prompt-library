@@ -29,11 +29,11 @@ Every prompt in this library includes:
 - **Sample Output** — a real tested result
 
 ## Status
-- [ ] `01-study-and-exams` (0/3 prompts)
-- [ ] `02-coding-and-debugging` (0/3 prompts)
-- [ ] `03-projects-and-reports` (0/3 prompts)
-- [ ] `04-career-and-cv` (0/3 prompts)
-- [ ] `05-data-and-excel` (0/3 prompts)
+- [ ] `01-study-and-exams` (3/3 prompts)
+- [ ] `02-coding-and-debugging` (3/3 prompts)
+- [ ] `03-projects-and-reports` (3/3 prompts)
+- [ ] `04-career-and-cv` (3/3 prompts)
+- [ ] `05-data-and-excel` (3/3 prompts)
 
 ## Connect
 - **Author:** Rashmika Nimesh — BICT Undergraduate | Aspiring Applied AI Professional
